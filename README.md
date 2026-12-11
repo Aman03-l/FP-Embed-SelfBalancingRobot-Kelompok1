@@ -6,7 +6,9 @@
 |----|------|-----|
 | 1  | Salman Al Ghifary | 5024221003 |
 | 2  | Imanuel abimanyu Herlambang | 5024201021 |
+
 **Arsitektur:** Closed-Loop Feedback Control | Dual-Core FreeRTOS ESP32 | Wi-Fi AP Remote (`192.168.4.1`)
+
 
 ## 1. Daftar Alat dan Bahan
 
